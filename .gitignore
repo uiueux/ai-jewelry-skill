@@ -1,0 +1,30 @@
+# Local credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+secrets.*
+.secrets/
+.netrc
+
+# Local inputs, downloads and logs
+/inputs/
+/results/
+/seaai-results/
+*.log
+*.zip
+
+# Python and editor state
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
